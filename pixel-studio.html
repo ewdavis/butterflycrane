@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ButterflyCrane Pixel Studio | The Butterfly and The Crane Studios</title>
+  <meta name="description" content="See how we use math to animate a turning page and the cycles of the tides in ButterflyCrane Pixel Studio.">
+  <meta name="theme-color" content="#102748">
+  <link rel="icon" href="assets/pair-Compact-Reverse.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="studio.css">
+  <script defer src="studio.js"></script>
+</head>
+<body>
+  <header class="wrap project-nav">
+    <a class="signature" href="index.html">
+      <img src="assets/pair-Compact-Reverse.svg" alt="The Butterfly and The Crane Studios" width="58" height="58">
+      <img src="assets/studio-name-Chalk.svg" alt="" width="289" height="54">
+    </a>
+    <a class="back" href="index.html">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12H3m7-7-7 7 7 7"/></svg>
+      Back to studio
+    </a>
+  </header>
+
+  <main class="wrap project">
+    <section class="project-intro" aria-labelledby="project-title">
+      <div>
+        <p class="label">ButterflyCrane</p>
+        <h1 id="project-title">Pixel Studio</h1>
+        <p class="lead">We draw with math.</p>
+        <p>We built Pixel Studio as an alternative to transformer-based and diffusion-based generative AI. Pixel Studio is an object-oriented, mathematics-driven procedural system. Each object has rules that define how it looks and moves.</p>
+        <p class="status">Pixel Studio is currently in early alpha development for our internal projects.</p>
+        <a class="jump" href="#motion-studies">See how it works
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v19m-7-7 7 7 7-7"/></svg>
+        </a>
+      </div>
+      <a class="shot" data-title="Animation workspace" href="assets/pixel-studio-hero.png" aria-label="Enlarge the animation workspace">
+        <img src="assets/pixel-studio-hero.png" width="3200" height="2064" alt="A book and three swimming characters in the Pixel Studio editor, with a timeline below.">
+      </a>
+    </section>
+
+    <section id="motion-studies" class="study" aria-labelledby="page-title">
+      <div>
+        <p class="label">Motion study 01</p>
+        <h2 id="page-title">Turning a page</h2>
+        <p>The spine stays still while the outer edge of the page swings up and over. Imagine the paper as a row of narrow strips. An equation tells each strip how high to lift as it moves. Together, the strips give the page its curl.</p>
+      </div>
+      <video controls muted playsinline preload="metadata" width="960" height="600" poster="assets/book-poster.png" aria-labelledby="page-title">
+        <source src="assets/book.mp4" type="video/mp4">
+        <a href="assets/book.gif">Watch the page turn</a>
+      </video>
+    </section>
+
+    <section class="study" aria-labelledby="torus-title">
+      <div>
+        <p class="label">Motion study 02</p>
+        <h2 id="torus-title">The Moon and the tides</h2>
+        <p>Imagine carrying a small hoop around a larger circle. If the hoop left a trail in the air, you’d see a doughnut shape. Mathematicians call it a torus. In our episode about the Moon, we use it to show how two tidal cycles fit together.</p>
+        <p class="note" id="torus-note">Watch the gold hoop trace the surface. The white dot follows both circles at once.</p>
+      </div>
+      <video controls muted playsinline preload="metadata" width="960" height="600" poster="assets/torus-poster.png" aria-labelledby="torus-title" aria-describedby="torus-note">
+        <source src="assets/torus.mp4" type="video/mp4">
+        <a href="assets/torus.gif">Watch the torus take shape</a>
+      </video>
+    </section>
+
+    <section class="gallery" aria-labelledby="gallery-title">
+      <p class="label">Workspace</p>
+      <h2 id="gallery-title">Inside Pixel Studio</h2>
+      <div class="screens">
+        <a class="shot" data-title="Shot review" href="assets/01-shot-review.png">
+          <img loading="lazy" width="3200" height="2064" src="assets/01-shot-review.png" alt="A spring tide scene with the Sun, Moon and Earth aligned.">
+          Shot review
+        </a>
+        <a class="shot" data-title="Book preset" href="assets/02-book-preset.png">
+          <img loading="lazy" width="3200" height="2064" src="assets/02-book-preset.png" alt="An open navigator’s book with controls for the paper, cover and page animation.">
+          Book preset
+        </a>
+        <a class="shot" data-title="Narration" href="assets/03-narration.png">
+          <img loading="lazy" width="3200" height="2064" src="assets/03-narration.png" alt="The Moon’s orbit above the narration timeline.">
+          Narration
+        </a>
+        <a class="shot" data-title="Storyboard" href="assets/04-storyboard.png">
+          <img loading="lazy" width="3200" height="2064" src="assets/04-storyboard.png" alt="A storyboard comparing the tides at Honolulu, Hilo and Boston.">
+          Storyboard
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap foot project-foot">
+    <div class="support">
+      <a href="https://ko-fi.com/symbioticarc" class="support-link" aria-label="Support me on Ko-fi">
+        <img src="assets/kofi.png" width="35" height="28" alt="">Support me
+      </a>
+      <div id="kofi"></div>
+    </div>
+    <nav class="socials" aria-label="Social links">
+      <a href="https://www.youtube.com/@ButterflyCrane">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 3.6c4.7 0 7.9.24 9 .62 1.2.4 1.85 1.15 2.18 2.36.36 1.33.42 3.14.42 5.42s-.06 4.09-.42 5.42c-.33 1.21-.98 1.96-2.18 2.36-1.1.38-4.3.62-9 .62s-7.9-.24-9-.62c-1.2-.4-1.85-1.15-2.18-2.36C.46 16.09.4 14.28.4 12s.06-4.09.42-5.42C1.15 5.37 1.8 4.62 3 4.22 4.1 3.84 7.3 3.6 12 3.6ZM9.8 8.3v7.4l6.4-3.7Z"/></svg>
+        YouTube
+      </a>
+      <a href="https://symbioticarc.substack.com">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 1h18v2H3zm0 4h18v2H3zm0 4h18v14l-9-5-9 5z"/></svg>
+        Substack
+      </a>
+    </nav>
+    <a class="back" href="index.html">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12H3m7-7-7 7 7 7"/></svg>
+      Back to studio
+    </a>
+    <small class="copyright">© 2026 Symbiotic Architectures LLC</small>
+  </footer>
+
+  <template id="player">
+    <div class="player">
+      <div class="playback">
+        <button type="button" class="toggle">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5l11 7-11 7Z"/></svg>
+        </button>
+        <input type="range" min="0" max="10" value="0" step="0.1" aria-label="Playback position">
+        <span class="time">0:00</span>
+        <button type="button" class="expand" aria-label="Full screen">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg>
+        </button>
+      </div>
+    </div>
+  </template>
+
+  <dialog class="viewer" aria-labelledby="shot-title">
+    <button class="circle close" type="button" aria-label="Close" autofocus>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg>
+    </button>
+    <a class="original" aria-label="Open full-resolution image in a new tab" target="_blank" rel="noopener"><img alt=""></a>
+    <div class="viewer-controls">
+      <button class="circle prev" type="button" aria-label="Previous screenshot">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg>
+      </button>
+      <p id="shot-title" aria-live="polite"></p>
+      <button class="circle next" type="button" aria-label="Next screenshot">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg>
+      </button>
+    </div>
+  </dialog>
+</body>
+</html>
